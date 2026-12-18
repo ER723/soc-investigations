@@ -59,7 +59,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 2 result rows from 22200 events scanned
 
   | src_ip | count |
-  |---|---|
+  | --- | --- |
   | 40.80.148.42 | 17483 |
   | 23.22.63.114 | 1235 |
 
@@ -68,7 +68,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 2 result rows from 22200 events scanned
 
   | src_ip | count | distinct_paths | distinct_agents | methods | first | last |
-  |---|---|---|---|---|---|---|
+  | --- | --- | --- | --- | --- | --- | --- |
   | 23.22.63.114 | 1235 | 1 | 1 | GET POST | 08/10/2016 21:45:09.983496 | 08/10/2016 21:46:53.591970 |
   | 40.80.148.42 | 17483 | 1871 | 50 | CONNECT GET OPTIONS POST PROPFIND TRACE | 08/10/2016 21:36:45.624893 | 08/10/2016 22:22:27.614541 |
 
@@ -78,7 +78,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: 1871 distinct paths, 50 agents, probing methods (OPTIONS PROPFIND TRACE CONNECT) = scanner behavior
 
   | count | distinct_paths | distinct_agents |
-  |---|---|---|
+  | --- | --- | --- |
   | 17483 | 1871 | 50 |
 
 
@@ -92,10 +92,10 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 20 result rows from 17483 events scanned
 
   | http_user_agent | count |
-  |---|---|
-  | Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.21 (KHTML, like Gecko) Chrom | 17364 |
+  | --- | --- |
+  | Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.21 (KHTML, like Gecko) Chrom... | 17364 |
   | Mozilla/5.0 (Windows NT 6.1; WOW64; Trident/7.0; rv:11.0) like Gecko | 61 |
-  | !(()&&!\|*\|*\| | 1 |
+  | `!(()&&!\|*\|*\|` | 1 |
   | ";print(md5(acunetix_wvs_security_test));$a=" | 1 |
   | $(nslookup 0GIaVBMt) | 1 |
   | ${10000071+9999854} | 1 |
@@ -107,7 +107,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 1 result rows from 1167 events scanned
 
   | count |
-  |---|
+  | --- |
   | 1167 |
 
 - **Search: supporting search**
@@ -116,7 +116,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: scanner marker acunetix_wvs_security_test appears in injected user-agent strings; product is now sold as Invicti Web + API
 
   | count |
-  |---|
+  | --- |
   | 17469 |
 
 
@@ -130,7 +130,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 30 result rows from 22200 events scanned
 
   | uri_path | count |
-  |---|---|
+  | --- | --- |
   | /joomla/index.php/component/search/ | 13415 |
   | /joomla/administrator/index.php | 1257 |
   | /joomla/index.php | 790 |
@@ -146,7 +146,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: paths like /administrator/index.php and /templates/protostar identify it
 
   | uri_path | count |
-  |---|---|
+  | --- | --- |
   | /joomla/index.php/component/search/ | 13415 |
   | /joomla/administrator/index.php | 1257 |
   | /joomla/index.php | 790 |
@@ -164,7 +164,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 4 result rows from 78683 events scanned
 
   | sourcetype | count |
-  |---|---|
+  | --- | --- |
   | suricata | 30625 |
   | stream:http | 22200 |
   | fgt_utm | 13918 |
@@ -175,7 +175,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 2 result rows from 22200 events scanned
 
   | dest_ip | count |
-  |---|---|
+  | --- | --- |
   | 192.168.250.70 | 19802 |
   | 192.168.250.40 | 1 |
 
@@ -184,7 +184,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 4 result rows from 7 events scanned
 
   | dest_ip | http_method | uri_path | count |
-  |---|---|---|---|
+  | --- | --- | --- | --- |
   | 108.161.187.134 | GET | /core/list.xml | 2 |
   | 108.161.187.134 | GET | /jed/list.xml | 2 |
   | 23.22.63.114 | GET | /poisonivy-is-coming-for-you-batman.jpeg | 2 |
@@ -196,7 +196,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: the web server fetched this image from 23.22.63.114; seen in stream:http and suricata
 
   | sourcetype | src_ip | dest_ip | count |
-  |---|---|---|---|
+  | --- | --- | --- | --- |
   | stream:http | 192.168.250.70 | 23.22.63.114 | 2 |
   | suricata | 192.168.250.70 | 23.22.63.114 | 3 |
   | suricata | 23.22.63.114 | 192.168.250.70 | 1 |
@@ -213,7 +213,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: Host header the web server used to reach 23.22.63.114 (port 1337 left out)
 
   | dest_ip | uri_path | http_method | count |
-  |---|---|---|---|
+  | --- | --- | --- | --- |
   | 23.22.63.114 | /poisonivy-is-coming-for-you-batman.jpeg | GET | 2 |
 
 - **Search: supporting search**
@@ -222,7 +222,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: Host header (site field) on the server's two requests to 23.22.63.114
 
   | _time | dest_ip | site | uri_path |
-  |---|---|---|---|
+  | --- | --- | --- | --- |
   | 2016-08-10T22:13:46.915+00:00 | 23.22.63.114 | prankglassinebracket.jumpingcrab.com:1337 | /poisonivy-is-coming-for-you-batman.jpeg |
   | 2016-08-10T22:06:21.569+00:00 | 23.22.63.114 | prankglassinebracket.jumpingcrab.com:1337 | /poisonivy-is-coming-for-you-batman.jpeg |
 
@@ -264,7 +264,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 2 result rows from 426 events scanned
 
   | src_ip | count | first | last |
-  |---|---|---|---|
+  | --- | --- | --- | --- |
   | 23.22.63.114 | 412 | 08/10/2016 21:45:21.226439 | 08/10/2016 21:46:51.394940 |
   | 40.80.148.42 | 14 | 08/10/2016 21:48:05.858372 | 08/10/2016 22:21:11.000931 |
 
@@ -274,7 +274,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: 412 login POSTs in about 90 seconds to the Joomla admin login, with a different password each time (form_data passwd=...), vs 14 POSTs over 33 minutes from the scanner IP
 
   | count |
-  |---|
+  | --- |
   | 412 |
 
 - **Search: what do the login POST bodies contain**
@@ -282,12 +282,12 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 5 result rows from 412 events scanned
 
   | _time | src_ip | form_data |
-  |---|---|---|
-  | 2016-08-10T21:45:47.348+00:00 | 23.22.63.114 | username=admin&task=login&return=aW5kZXgucGhw&option=com_login&passwd=purple&093 |
-  | 2016-08-10T21:45:47.346+00:00 | 23.22.63.114 | username=admin&task=login&return=aW5kZXgucGhw&option=com_login&passwd=guitar&764 |
-  | 2016-08-10T21:45:47.258+00:00 | 23.22.63.114 | username=admin&task=login&return=aW5kZXgucGhw&option=com_login&passwd=bailey&55f |
-  | 2016-08-10T21:45:47.158+00:00 | 23.22.63.114 | username=admin&task=login&return=aW5kZXgucGhw&option=com_login&passwd=tigers&2e3 |
-  | 2016-08-10T21:45:47.160+00:00 | 23.22.63.114 | username=admin&task=login&return=aW5kZXgucGhw&option=com_login&passwd=morgan&41f |
+  | --- | --- | --- |
+  | 2016-08-10T21:45:47.348+00:00 | 23.22.63.114 | username=admin&task=login&return=aW5kZXgucGhw&option=com_login&passwd=purple&093... |
+  | 2016-08-10T21:45:47.346+00:00 | 23.22.63.114 | username=admin&task=login&return=aW5kZXgucGhw&option=com_login&passwd=guitar&764... |
+  | 2016-08-10T21:45:47.258+00:00 | 23.22.63.114 | username=admin&task=login&return=aW5kZXgucGhw&option=com_login&passwd=bailey&55f... |
+  | 2016-08-10T21:45:47.158+00:00 | 23.22.63.114 | username=admin&task=login&return=aW5kZXgucGhw&option=com_login&passwd=tigers&2e3... |
+  | 2016-08-10T21:45:47.160+00:00 | 23.22.63.114 | username=admin&task=login&return=aW5kZXgucGhw&option=com_login&passwd=morgan&41f... |
 
 
 ### Q109
@@ -300,7 +300,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 2 result rows from 86 events scanned
 
   | sourcetype | src_ip | dest_ip | http_method | count |
-  |---|---|---|---|---|
+  | --- | --- | --- | --- | --- |
   | stream:http | 40.80.148.42 | 192.168.250.70 | GET | 13 |
   | stream:http | 40.80.148.42 | 192.168.250.70 | POST | 1 |
 
@@ -309,7 +309,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 14 result rows from 14 events scanned
 
   | _time | http_method | uri_path | uri_query | http_content_type | form_data |
-  |---|---|---|---|---|---|
+  | --- | --- | --- | --- | --- | --- |
   | 2016-08-10T21:36:53.296+00:00 | GET | /cgi-bin/le_check_v3.exe |  | text/html |  |
   | 2016-08-10T21:36:58.846+00:00 | POST | /_vti_bin/shtml.exe | _vti_rpc | text/html | method=open service:3.0.2.1105&service_name=/ |
   | 2016-08-10T21:36:59.510+00:00 | GET | /ZAk5LbgaGf.exe |  | text/html |  |
@@ -327,7 +327,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 66 result rows from 14238 events scanned
 
   | src_ip | uri_path | count | first |
-  |---|---|---|---|
+  | --- | --- | --- | --- |
   | 40.80.148.42 | /console/j_security_check | 1 | 08/10/2016 21:36:55.578376 |
   | 40.80.148.42 | /_vti_bin/shtml.exe | 1 | 08/10/2016 21:36:58.846729 |
   | 40.80.148.42 | /_vti_bin/_vti_aut/author.dll | 1 | 08/10/2016 21:36:59.060361 |
@@ -345,9 +345,9 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 14 result rows from 14 events scanned
 
   | _time | form_data | http_content_type |
-  |---|---|---|
-  | 2016-08-10T21:48:05.858+00:00 | username=admin&passwd=batman&option=com_login&task=login&return=aW5kZXgucGhw&e5e | text/html; charset=UTF-8 |
-  | 2016-08-10T21:50:31.324+00:00 | install_package=%3C%3Fphp%0D%0A%24d%3D'%24kh%3D%225%7C3481%225%7C%3B%24kf%3D5%7C | text/html; charset=UTF-8 |
+  | --- | --- | --- |
+  | 2016-08-10T21:48:05.858+00:00 | username=admin&passwd=batman&option=com_login&task=login&return=aW5kZXgucGhw&e5e... | text/html; charset=UTF-8 |
+  | 2016-08-10T21:50:31.324+00:00 | install_package=%3C%3Fphp%0D%0A%24d%3D'%24kh%3D%225%7C3481%225%7C%3B%24kf%3D5%7C... | text/html; charset=UTF-8 |
   | 2016-08-10T21:51:36.472+00:00 | action=chdir_event&dir=&option=com_extplorer | application/x-javascript |
   | 2016-08-10T21:51:36.474+00:00 | start=0&limit=150&dir=&option=com_extplorer&action=getdircontents&sendWhat=both | application/x-javascript |
   | 2016-08-10T21:51:36.526+00:00 | option=com_extplorer&action=getdircontents&dir=&sendWhat=dirs&node=ext_root | application/x-javascript |
@@ -360,7 +360,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 4 result rows from 100 events scanned
 
   | sourcetype | count |
-  |---|---|
+  | --- | --- |
   | fgt_utm | 15 |
   | iis | 14 |
   | stream:http | 16 |
@@ -372,15 +372,15 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: PHP code (obfuscated) sent through the installer into the site's tmp folder after the admin login; not an executable, no file name in the request; seen in stream:http only
 
   | _time | src_ip | dest_ip | uri_path | task | installtype | install_dir |
-  |---|---|---|---|---|---|---|
-  | 2016-08-10T21:50:31.324+00:00 | 40.80.148.42 | 192.168.250.70 | /joomla/administrator/index.php | install.install | upload | C:\inetpub\wwwroot\joomla/tmp |
+  | --- | --- | --- | --- | --- | --- | --- |
+  | 2016-08-10T21:50:31.324+00:00 | 40.80.148.42 | 192.168.250.70 | /joomla/administrator/index.php | install.install | upload | `C:\inetpub\wwwroot\joomla/tmp` |
 
 - **Search: suricata events mentioning .exe and the attacker IP**
   - Query: `index=botsv1 earliest=0 sourcetype=suricata 40.80.148.42 *.exe | stats count by alert.signature`
   - Result: 3 result rows from 55 events scanned
 
   | alert.signature | count |
-  |---|---|
+  | --- | --- |
   | ET WEB_SERVER /system32/ in Uri - Possible Protected Directory Access Attempt | 10 |
   | ET WEB_SERVER cmd.exe In URI - Possible Command Execution Attempt | 10 |
   | GPL EXPLOIT unicode directory traversal attempt | 5 |
@@ -390,7 +390,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 2 result rows from 30 events scanned
 
   | event_type | count |
-  |---|---|
+  | --- | --- |
   | fileinfo | 16 |
   | http | 14 |
 
@@ -402,7 +402,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 1 result rows from 76 events scanned
 
   | sourcetype | src_ip | dest_ip | count |
-  |---|---|---|---|
+  | --- | --- | --- | --- |
   | suricata | 40.80.148.42 | 192.168.250.70 | 1 |
 
 - **Search: the suricata event for this file**
@@ -414,7 +414,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: fgt_utm and suricata both log this file from 40.80.148.42 to 192.168.250.70 within 2 seconds at 21:52:45-47 UTC; FortiGate flagged it as a virus but action=monitored (not blocked)
 
   | sourcetype | src | dst | count |
-  |---|---|---|---|
+  | --- | --- | --- | --- |
   | fgt_utm | 40.80.148.42 | 192.168.250.70 | 1 |
   | suricata | 40.80.148.42 | 192.168.250.70 | 1 |
 
@@ -424,7 +424,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: Sysmon event types and times for 3791.exe on the Windows host
 
   | eid | count | first | last |
-  |---|---|---|---|
+  | --- | --- | --- | --- |
   | 1 | 5 | 08/10/2016 21:56:18 | 08/10/2016 22:08:13 |
   | 3 | 1 | 08/10/2016 21:56:19 | 08/10/2016 21:56:19 |
   | 5 | 1 | 08/10/2016 22:21:58 | 08/10/2016 22:21:58 |
@@ -436,12 +436,12 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: the five Sysmon process-creation events that mention 3791.exe: image, parent and command line
 
   | _time | image | parent | cmd |
-  |---|---|---|---|
-  | 2016-08-10T21:56:18.000+00:00 | C:\inetpub\wwwroot\joomla\3791.exe | C:\Windows\SysWOW64\cmd.exe | 3791.exe   |
-  | 2016-08-10T21:56:18.000+00:00 | C:\Windows\System32\conhost.exe | C:\Windows\SysWOW64\cmd.exe | \??\C:\Windows\system32\conhost.exe 0xffffffff |
-  | 2016-08-10T21:56:18.000+00:00 | C:\Windows\SysWOW64\cmd.exe | C:\Program Files (x86)\PHP\v5.5\php-cgi.exe | cmd.exe /c "3791.exe 2&gt;&amp;1" |
-  | 2016-08-10T21:58:23.000+00:00 | C:\Windows\SysWOW64\cmd.exe | C:\inetpub\wwwroot\joomla\3791.exe | C:\Windows\system32\cmd.exe |
-  | 2016-08-10T22:08:13.000+00:00 | C:\Windows\SysWOW64\cmd.exe | C:\inetpub\wwwroot\joomla\3791.exe | C:\Windows\system32\cmd.exe |
+  | --- | --- | --- | --- |
+  | 2016-08-10T21:56:18.000+00:00 | `C:\inetpub\wwwroot\joomla\3791.exe` | `C:\Windows\SysWOW64\cmd.exe` | 3791.exe |
+  | 2016-08-10T21:56:18.000+00:00 | `C:\Windows\System32\conhost.exe` | `C:\Windows\SysWOW64\cmd.exe` | `\??\C:\Windows\system32\conhost.exe 0xffffffff` |
+  | 2016-08-10T21:56:18.000+00:00 | `C:\Windows\SysWOW64\cmd.exe` | `C:\Program Files (x86)\PHP\v5.5\php-cgi.exe` | cmd.exe /c "3791.exe 2&gt;&amp;1" |
+  | 2016-08-10T21:58:23.000+00:00 | `C:\Windows\SysWOW64\cmd.exe` | `C:\inetpub\wwwroot\joomla\3791.exe` | `C:\Windows\system32\cmd.exe` |
+  | 2016-08-10T22:08:13.000+00:00 | `C:\Windows\SysWOW64\cmd.exe` | `C:\inetpub\wwwroot\joomla\3791.exe` | `C:\Windows\system32\cmd.exe` |
 
 
 ### Q110
@@ -454,7 +454,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Result: 5 result rows from 76 events scanned
 
   | sourcetype | count |
-  |---|---|
+  | --- | --- |
   | WinEventLog:Security | 3 |
   | XmlWinEventLog:Microsoft-Windows-Sysmon/Operational | 69 |
   | fgt_utm | 1 |
@@ -467,8 +467,8 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: Sysmon Event ID 1 for 3791.exe at 21:56:18 UTC (parent cmd.exe, run by IUSR); its SHA-256 equals the FortiGate checksum for the same file
 
   | _time | eid | img | md5 | sha256 |
-  |---|---|---|---|---|
-  | 2016-08-10T21:56:18.000+00:00 | 1 | C:\inetpub\wwwroot\joomla\3791.exe | AAE3F5A29935E6ABCC2C2754D12A9AF0 | EC78C938D8453739CA2A370B9C275971EC46CAF6E479DE2B2D04E97CC47FA45D |
+  | --- | --- | --- | --- | --- |
+  | 2016-08-10T21:56:18.000+00:00 | 1 | `C:\inetpub\wwwroot\joomla\3791.exe` | AAE3F5A29935E6ABCC2C2754D12A9AF0 | EC78C938D8453739CA2A370B9C275971EC46CAF6E479DE2B2D04E97CC47FA45D |
 
 - **Search: supporting search**
   - Query: `index=botsv1 earliest=0 sourcetype="XmlWinEventLog:Microsoft-Windows-Sysmon/Operational" 3791.exe | rex field=_raw "MD5=(?<md5>[0-9A-Fa-f]{32})" | stats count by md5`
@@ -476,7 +476,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: all MD5 values in any Sysmon event that mentions the file; this includes other events, so it does not isolate the file's own hash
 
   | md5 | count |
-  |---|---|
+  | --- | --- |
   | 04B04C070EE3F41EDF92FB3C3D52A404 | 1 |
   | 0E9317A95DD3E678AFCD457DAAD01DA5 | 2 |
   | 10FD6F9A2A86863B906AFFA74CA5D99D | 1 |
@@ -531,7 +531,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: earliest login POST from 23.22.63.114 at 21:45:21.226 UTC; passwd extracted from form_data; followed by letmein, qwerty, 1234, 123456 within about 35 ms (automated brute force)
 
   | _time | src_ip | passwd |
-  |---|---|---|
+  | --- | --- | --- |
   | 2016-08-10T21:45:21.226+00:00 | 23.22.63.114 | 12345678 |
 
 
@@ -546,7 +546,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: six-character brute-force password that matches the Coldplay song Yellow; found by filtering len(passwd)=6 from form_data; each password was tried once
 
   | _time | src_ip | passwd | len |
-  |---|---|---|---|
+  | --- | --- | --- | --- |
   | 2016-08-10T21:45:30.867+00:00 | 23.22.63.114 | yellow | 6 |
 
 - **Search: supporting search**
@@ -555,7 +555,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: count of six-character brute-force passwords from 23.22.63.114 (213 expected); the list itself was reviewed in a CSV export
 
   | six_char_passwords |
-  |---|
+  | --- |
   | 213 |
 
 
@@ -570,7 +570,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: password submitted at 21:48:05.858 UTC by 40.80.148.42; the scan from 23.22.63.114 had tried it at 21:46:33.689; followed by admin-only actions (installer upload 21:50:31); status 303 did not separate success from failure because all scan responses were 303
 
   | _time | src_ip | passwd |
-  |---|---|---|
+  | --- | --- | --- |
   | 2016-08-10T21:48:05.858+00:00 | 40.80.148.42 | batman |
 
 - **Search: supporting search**
@@ -579,7 +579,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: response status of the login POSTs from 23.22.63.114; 303 expected for all, so status cannot separate success from failure
 
   | status | count |
-  |---|---|
+  | --- | --- |
   | 303 | 411 |
 
 
@@ -594,7 +594,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: average password length across all 412 brute-force attempts from 23.22.63.114 is 6.17, rounded to 6
 
   | avg_len | avg_len_rounded |
-  |---|---|
+  | --- | --- |
   | 6.174757281553398 | 6 |
 
 
@@ -609,7 +609,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: scan from 23.22.63.114 tried batman at 21:46:33.689 UTC; compromised login from 40.80.148.42 at 21:48:05.858 UTC; difference 92.169 s rounded to 2 decimals
 
   | scan_time | login_time | seconds |
-  |---|---|---|
+  | --- | --- | --- |
   | 1470865593.689288 | 1470865685.858372 | 92.17 |
 
 
@@ -624,7 +624,7 @@ Po1s0n1vy scanned the Wayne Enterprises web server (imreallynotbatman.com, Jooml
   - Meaning: 412 distinct passwords among 412 login POSTs from 23.22.63.114; none repeated
 
   | unique_passwords | attempts |
-  |---|---|
+  | --- | --- |
   | 412 | 412 |
 
 
