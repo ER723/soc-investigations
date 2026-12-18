@@ -1,4 +1,4 @@
-# Investigation 01: Web defacement (Splunk BOTS v1, scenario 1)
+# Investigation 02: Web defacement (Splunk BOTS v1, scenario 1)
 
 | Field | Value |
 |---|---|
