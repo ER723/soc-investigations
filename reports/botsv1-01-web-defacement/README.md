@@ -654,6 +654,18 @@ The Q112 hex message is in the oldest VirusTotal Community comment on the chosen
 
 **Limitation.** I could not retrieve the historic hex record myself. WhoisFreaks returned one snapshot (registrant Lillian Rose, Toxicodendron Inc, eNom, lillian@po1s0n1vy.com) without hex values, so it did not confirm the hex but did tie the domain to the po1s0n1vy.com registrant.
 
+## Recommended actions and escalation
+
+These are recommendations based on the evidence above, not findings. In a real incident I would escalate to Tier 2 / incident response at once, because an executable ran on the web server.
+
+- **Contain:** isolate the web server (192.168.250.70).
+- **Block:** 40.80.148.42 and 23.22.63.114. FortiGate flagged 3791.exe as a virus but only monitored it (action=monitored), so change that policy to block.
+- **Credentials:** reset the Joomla admin password, which was in a common-password list, and add login rate limiting and lockout. 412 attempts in about 90 seconds were not stopped.
+- **Clean-up:** treat the server as compromised. Remove 3791.exe and the files from the 21:50:31 installer upload, look for web shells, and restore from a known-good backup instead of cleaning in place.
+- **Hunt:** search other hosts for the 3791.exe hashes (Q110) and for traffic to 23.22.63.114.
+- **Detections to add:** many login POSTs from one IP in a short time; a web-server process (php-cgi.exe) starting cmd.exe or an executable from the web root.
+- **Hand-over to Tier 2:** timeline, IP addresses, file name, hashes and the Sysmon process tree.
+
 ## Limitations
 
 - Q111-Q113 rely on outside sources. Q113 was not independently verified from primary WHOIS history.
